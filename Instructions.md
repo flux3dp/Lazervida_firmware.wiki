@@ -1,5 +1,7 @@
 ## Bootloader
-The Lazervida_Bootloader.bin is designed to be loaded into address 0x8000000
+The repo of bootloader is a submodule of this repo.
+
+The `Lazervida_Bootloader.bin` is designed to be loaded into address 0x8000000
 ### build
 ```
 cd bootloader
@@ -8,7 +10,7 @@ make -j8
 ```
 
 ## Main firmware
-The Lazervida.bin is designed to be loaded into address 0x8009000
+The `Lazervida.bin` is designed to be loaded into address 0x8009000
 ### build
 ```
 make clean
