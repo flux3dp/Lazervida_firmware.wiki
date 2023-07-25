@@ -16,6 +16,6 @@ make -j8
 ```
 
 ## Others
-NOTE: There should be a magic string between the bootloader and main firmware
-
-To create a complete binary, you should use the `create-complete-binary.sh` inside helper_tools
+1. NOTE: There should be a magic string between the bootloader and main firmware
+2. To create a complete binary, you should use the `create-complete-binary.sh` inside helper_tools
+3. The firmware.bin to be dragged and dropped into the USB storage for the bootloader to update is actually renamed from the built "Lazervida.hex" file instead of the Lazervida.bin file
